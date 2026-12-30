@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Política de privacidade | Obsidian Backup</title>
+<style>
+*{box-sizing:border-box}body{color:#192d2a;background:#faf9f3;font:1.04rem/1.7 system-ui,sans-serif;margin:0}body>div{max-width:47rem;margin:auto;padding:0 clamp(1.25rem,5vw,3rem)}
+a{color:#146351;text-decoration-thickness:1px;text-underline-offset:.24em}a:hover{color:#904620}a:focus-visible{outline:3px solid #ce742a;outline-offset:4px}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:.9rem;flex-wrap:wrap;padding:1.4rem 0;font-size:.9rem}
+header{border-bottom:1px solid #b6c7bc}header a:first-child{display:flex;align-items:center;gap:.55rem;font-weight:720;text-decoration:none;color:#192d2a}
+main{padding:clamp(2.6rem,7vw,4.5rem) 0 2.7rem}
+h1,h2{font-family:Georgia,serif;font-weight:normal;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(2.4rem,7vw,3.95rem);line-height:1.05;margin:.4rem 0 1.4rem}h2{font-size:1.65rem;line-height:1.2;margin:2rem 0 .6rem}
+p{margin:0 0 1rem}main>p:first-child{font-size:.76rem;letter-spacing:.12em;color:#256253;font-weight:700;text-transform:uppercase}.lead{font-size:1.2rem;line-height:1.56;color:#39554b}
+code{font-size:.95em;color:#235b4b}footer{border-top:1px solid #b6c7bc;color:#3c564c}svg{flex:none}
+</style>
+</head>
+<body><div>
+<header>
+<a href="./"><svg width="26" height="30" viewBox="0 0 26 30" fill="none" aria-hidden="true"><rect x="3" y="2" width="21" height="26" rx="3" fill="#186151"/><path d="M1 8h5M1 15h5M1 22h5" stroke="#ba692c" stroke-width="2" stroke-linecap="round"/><path d="m9 15 4 4 7-8" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Obsidian Backup</a>
+<a href="./">Página inicial</a>
+</header>
+<main>
+<p>Obsidian Backup · Uso pessoal</p>
+<h1>Política de privacidade</h1>
+<p class="lead">O Obsidian Backup usa o Google Drive exclusivamente para guardar e verificar cópias do cofre escolhido pelo titular da conta. O programa funciona no computador do titular, sem servidor próprio de backup.</p>
+<h2>Quais dados o programa usa?</h2>
+<p>O arquivo ZIP inclui as notas, os anexos, as configurações do Obsidian e os dados dos plugins presentes no cofre. Esses dados podem conter informações pessoais. O arquivo não tem senha nem criptografia adicional do aplicativo. A lixeira interna e as versões antigas do Syncthing ficam fora da cópia.</p>
+<p>A permissão <code>drive.file</code> limita o acesso aos arquivos criados pelo aplicativo ou que o usuário disponibilize a ele. O programa cria a pasta de destino, envia e lista as cópias, compara nomes, tamanhos e somas de verificação e baixa o primeiro arquivo para testar a recuperação. O programa usa esses dados para verificar a integridade e identificar suas cópias antigas.</p>
+<h2>Onde ficam as cópias e por quanto tempo?</h2>
+<p>O Google Drive armazena os arquivos na conta autorizada. A instalação conserva as 30 cópias mais recentes que registrou e verificou. Ao superar esse limite, envia as mais antigas à lixeira do Drive. Arquivos fora do histórico da instalação podem permanecer até que o titular os exclua.</p>
+<p>No computador, o programa guarda a autorização do Google, a configuração do rclone e um histórico de nomes e somas de verificação em arquivos de acesso restrito ao usuário. O sistema pode manter registros das execuções. O programa remove os arquivos de trabalho ao concluir a tarefa. Cópias locais criadas manualmente e o arquivo de credenciais baixado pelo usuário permanecem até a exclusão pelo titular.</p>
+<h2>Com quem os dados são compartilhados?</h2>
+<p>O programa envia o backup ao Google Drive pela conexão segura do rclone. Ele não cria links públicos, não vende dados e não os usa para publicidade ou treinamento de modelos. O acesso às cópias depende das permissões da conta e da pasta no Google Drive.</p>
+<p>O uso das informações recebidas pelas APIs do Google segue a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, inclusive os requisitos de uso limitado.</p>
+<h2>Como interromper o acesso e excluir os dados?</h2>
+<p>Desative o agendamento no computador e remova a conexão com Obsidian Backup nas <a href="https://myaccount.google.com/connections">configurações da Conta Google</a>. A revogação interrompe o acesso futuro. As cópias existentes permanecem na conta.</p>
+<p>Para apagar as cópias, revise a pasta <strong>Backup Obsidian</strong> no Drive e exclua os arquivos desejados. Para exclusão definitiva, selecione apenas essas cópias na lixeira e confirme a exclusão. No computador, remova a configuração, as credenciais, o histórico e eventuais cópias locais que não queira manter.</p>
+<h2>Visitas ao site e contato</h2>
+<p>Estas páginas não têm formulários nem ferramentas próprias de análise. O GitHub Pages registra o endereço IP dos visitantes por segurança, conforme a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">política de privacidade do GitHub</a>.</p>
+<p>O responsável pelo projeto é <a href="https://github.com/CaioFARJ">CaioFARJ</a>. Para tratar de dados da conta, use o contato de suporte indicado na tela de consentimento do Google. Nunca publique credenciais, notas ou backups no GitHub.</p>
+</main>
+<footer><span>Projeto pessoal independente</span><a href="https://github.com/CaioFARJ/obsidian-backup-info">Projeto no GitHub</a></footer>
+</div></body>
+</html>
